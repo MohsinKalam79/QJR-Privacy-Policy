@@ -1,9 +1,12 @@
 # Quick Jesus Reminder – Privacy Policy
 
 **App Name:** Quick Jesus Reminder
+
 **Developer:** Collette Global LLC
+
 **Platforms:** iOS and Android
-**Effective Date:** November 17, 2026
+
+**Effective Date:** December 14, 2026
 
 ---
 
@@ -97,6 +100,7 @@ Your information may be used to:
 * Review theme requests you submit
 * Personalize supported app functionality
 * Provide premium features (where applicable)
+* Verify purchases and manage subscriptions
 * Maintain app security and reliability
 * Troubleshoot technical issues
 * Improve app functionality and user experience
@@ -121,13 +125,21 @@ Certain features that depend on an account, such as syncing account information 
 
 ## 6. Subscriptions, Payments, and Platform Availability
 
-### Android Users (Free Access)
+### Android Users (Google Play Subscriptions)
 
-Quick Jesus Reminder is currently **completely free to use on Android**. There are no in-app purchases, paid subscriptions, or payment processing on the Android version of the app.
+In-app purchases and auto-renewable subscriptions are available on Android to provide access to premium features and content.
+
+* All subscription purchases on Android are processed solely through Google Play.
+* Subscription pricing, available plans, billing periods, and renewal information are displayed within the Android app before a purchase is completed.
+* Payment is charged to the user's Google Play account upon confirmation of purchase.
+* Subscriptions automatically renew unless canceled before the renewal date in accordance with Google Play's subscription terms.
+* Android users can manage or cancel their subscriptions in the Google Play Store app under **Payments & subscriptions → Subscriptions**.
+* To verify a purchase, we receive a purchase token, order ID, and subscription status from Google Play and store them with your device identifier and account. We do not receive or store your payment card details.
+* Refund requests are handled according to Google Play's refund policies.
 
 ### iOS Users (In-App Subscriptions)
 
-In-app purchases and auto-renewable subscriptions are **available exclusively on iOS** to provide access to premium features and content.
+In-app purchases and auto-renewable subscriptions are **available on iOS** to provide access to premium features and content.
 
 * All subscription purchases on iOS are processed solely through Apple's App Store.
 * Subscription pricing, available plans, billing periods, and renewal information are displayed within the iOS app before a purchase is completed.
@@ -209,7 +221,8 @@ Quick Jesus Reminder may rely on services provided by Apple, Google, and other t
 
 Platform-related services may include:
 
-* App Store purchases and auto-renewable subscriptions (iOS only)
+* App Store purchases and auto-renewable subscriptions (iOS)
+* Google Play purchases and auto-renewable subscriptions (Android)
 * Push notification services (Apple Push Notification service and Firebase Cloud Messaging)
 * Cloud hosting, authentication, and database infrastructure
 * iOS and Android platform functionality
@@ -218,21 +231,20 @@ The use of Apple or Google services may also be subject to their respective priv
 
 ---
 
-## 12. Auto-Renewable Subscriptions (iOS Only)
+## 12. Auto-Renewable Subscriptions
 
-Auto-renewable subscriptions apply **only to the iOS version** of Quick Jesus Reminder; Android users are not charged for subscriptions.
-
-On iOS, Quick Jesus Reminder may provide monthly, yearly, or other available subscription options as displayed within the app.
+Quick Jesus Reminder may provide monthly, yearly, or other available subscription options on iOS and Android, as displayed within the app.
 
 Subscription details, including pricing and billing periods, are presented to users before purchase.
 
-Subscriptions automatically renew unless canceled according to Apple's subscription management policies.
+Subscriptions automatically renew unless canceled according to the store's subscription management policies.
 
-iOS users can manage their subscription through:
+You can manage your subscription through:
 
-**Apple ID → Subscriptions**
+* **iOS:** Apple ID → Subscriptions
+* **Android:** Google Play Store → Payments & subscriptions → Subscriptions
 
-The exact options available may depend on the user's device and iOS version.
+The exact options available may depend on your device and operating system version.
 
 ---
 
@@ -241,6 +253,8 @@ The exact options available may depend on the user's device and iOS version.
 For iOS users, Quick Jesus Reminder uses Apple's Standard Terms of Use (EULA), available at:
 
 [https://www.apple.com/legal/internet-services/itunes/dev/stdeula/](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+
+For Android users, purchases made through Google Play are also subject to the Google Play Terms of Service.
 
 ---
 
@@ -253,6 +267,7 @@ Depending on the features and platform you use, you may be able to:
 * Change your preferred notification time
 * Manage your account preferences
 * Manage or cancel your Apple subscription (iOS users)
+* Manage or cancel your Google Play subscription (Android users)
 * Request deletion of your account and associated data
 * Contact us regarding your personal information
 
